@@ -1,0 +1,26 @@
+{
+ "name": "Learn English",
+ "short_name": "Learn English",
+ "description": "Verbes irréguliers avec audio, hors ligne",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#a9d8f5",
+ "theme_color": "#a9d8f5",
+ "lang": "fr",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
